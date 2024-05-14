@@ -1,4 +1,4 @@
-## **Módulo Vindi Payments (VP) para Magento 2**
+## **Vindi Payments (VP) - Magento 2**
 
 _Esta wiki descreve o processo para instalação e configuração do módulo Vindi para Magento, que permite processar pagamentos utilizando Cartão de Crédito, Boleto, Pix e Bolepix._
 
